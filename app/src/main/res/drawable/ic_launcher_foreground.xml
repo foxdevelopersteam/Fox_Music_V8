@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.82"
+        android:scaleY="0.82"
+        android:pivotX="54"
+        android:pivotY="54"
+        android:translateX="-5"
+        android:translateY="-5">
+        <!-- head -->
+        <path android:fillColor="#FF6B00"
+            android:pathData="M30,26 L46,42 L62,42 L78,26 L82,56 L54,86 L26,56 Z" />
+        <!-- inner ears -->
+        <path android:fillColor="#1E1E1E" android:pathData="M34,36 L43,44 L33,48 Z" />
+        <path android:fillColor="#1E1E1E" android:pathData="M74,36 L65,44 L75,48 Z" />
+        <!-- white cheeks -->
+        <path android:fillColor="#FFF3E0"
+            android:pathData="M26,56 L40,62 L54,70 L68,62 L82,56 L54,86 Z" />
+        <!-- eyes -->
+        <path android:fillColor="#1E1E1E" android:pathData="M38,52 L46,55 L38,58 Z" />
+        <path android:fillColor="#1E1E1E" android:pathData="M70,52 L62,55 L70,58 Z" />
+        <!-- nose -->
+        <path android:fillColor="#1E1E1E" android:pathData="M50,80 L58,80 L54,86 Z" />
+    </group>
+    <!-- music note badge -->
+    <path android:fillColor="#1E1E1E"
+        android:pathData="M57,72 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 Z" />
+    <path android:fillColor="#FFB300"
+        android:pathData="M63.5,79 a4.5,3.5 0 1,0 9,0 a4.5,3.5 0 1,0 -9,0 Z" />
+    <path android:fillColor="#FFB300" android:pathData="M70.5,79 L70.5,62 L72.5,62 L72.5,79 Z" />
+    <path android:fillColor="#FFB300"
+        android:pathData="M72.5,62 C78,63 80,68 79,73 C77,69 75,68 72.5,67.5 Z" />
+</vector>
